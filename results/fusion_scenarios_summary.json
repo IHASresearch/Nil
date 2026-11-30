@@ -1,0 +1,57 @@
+[
+    {
+        "scenario_id": 1,
+        "name": "Temiz Hava Sahası (Dronsuz)",
+        "p_rf": 0.001297593116760254,
+        "rf_identity": "Drone_DJI_OcuSync",
+        "p_vision": 0.0,
+        "p_fused": 0.0011128019111426757,
+        "threat": "GREEN",
+        "status": "CLEAR_AIRSPACE",
+        "dashboard": "C:/Users/Emine Nil/.gemini/antigravity/scratch/drone_rf_vision_fusion/results\\scenario_1_dashboard.png"
+    },
+    {
+        "scenario_id": 2,
+        "name": "Net Görüşte DJI Dron Tehdidi",
+        "p_rf": 0.9999787352862768,
+        "rf_identity": "Drone_DJI_OcuSync",
+        "p_vision": 0.8903455652719183,
+        "p_fused": 0.999,
+        "threat": "RED",
+        "status": "CONFIRMED_DRONE_THREAT",
+        "dashboard": "C:/Users/Emine Nil/.gemini/antigravity/scratch/drone_rf_vision_fusion/results\\scenario_2_dashboard.png"
+    },
+    {
+        "scenario_id": 3,
+        "name": "Sisli Havada FPV Dron (Optik Körlük)",
+        "p_rf": 0.9999793063889229,
+        "rf_identity": "Drone_FPV_FHSS",
+        "p_vision": 0.10226422569027611,
+        "p_fused": 0.8999813757500306,
+        "threat": "RED",
+        "status": "RF_EARLY_WARNING",
+        "dashboard": "C:/Users/Emine Nil/.gemini/antigravity/scratch/drone_rf_vision_fusion/results\\scenario_3_dashboard.png"
+    },
+    {
+        "scenario_id": 4,
+        "name": "Kuş Yanlış Alarmının Bastırılması",
+        "p_rf": 0.0014380812644958496,
+        "rf_identity": "Drone_DJI_OcuSync",
+        "p_vision": 0.4994013878578872,
+        "p_fused": 0.04215510427036755,
+        "threat": "YELLOW",
+        "status": "FALSE_ALARM_SUPPRESSED",
+        "dashboard": "C:/Users/Emine Nil/.gemini/antigravity/scratch/drone_rf_vision_fusion/results\\scenario_4_dashboard.png"
+    },
+    {
+        "scenario_id": 5,
+        "name": "WiFi Kumandalı Dron Tespiti",
+        "p_rf": 0.9999284340447048,
+        "rf_identity": "Drone_WiFi_Control",
+        "p_vision": 0.8903455652719183,
+        "p_fused": 0.999,
+        "threat": "RED",
+        "status": "CONFIRMED_DRONE_THREAT",
+        "dashboard": "C:/Users/Emine Nil/.gemini/antigravity/scratch/drone_rf_vision_fusion/results\\scenario_5_dashboard.png"
+    }
+]

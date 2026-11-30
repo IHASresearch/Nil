@@ -1,0 +1,19 @@
+{
+    "classes": [
+        "Background_NoDrone",
+        "Drone_DJI_OcuSync",
+        "Drone_FPV_FHSS",
+        "Drone_WiFi_Control"
+    ],
+    "sample_length": 1024,
+    "sampling_rate_hz": 20000000.0,
+    "n_total_samples": 4000,
+    "n_train": 3200,
+    "n_test": 800,
+    "snr_min_db": -5,
+    "snr_max_db": 20,
+    "shape": [
+        2,
+        1024
+    ]
+}
